@@ -3,7 +3,7 @@
 **Pregunta central:** ¿Qué factores sociodemográficos y educativos se asocian con la probabilidad de permanencia en el mercado laboral para cada bloque de edad (**50–59 años** y **60+ años**) en Colombia, según la Gran Encuesta Integrada de Hogares (GEIH) de septiembre de 2025?
 
 **Tablero interactivo en vivo (GitHub Pages):**  
-https://techapy-cs.github.io/economia-plateada-geih-colombia/
+https://techapy-cs.github.io/economia-plateada-GEIH-Colombia/
 
 **Autora:** Claudia Patricia Suárez · **TechaPÿ** (*Transformando datos en decisiones*)
 
